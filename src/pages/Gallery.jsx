@@ -18,19 +18,84 @@ import video2 from "../assets/Evideos/v2.mp4";
 import video3 from "../assets/Evideos/v3.mp4";
 
 const galleryItems = [
-  { id: 1, type: "image", src: image1 },
-  { id: 2, type: "image", src: image2 },
-  { id: 3, type: "image", src: image3 },
-  { id: 4, type: "image", src: image4 },
-  { id: 5, type: "image", src: image5 },
-  { id: 6, type: "image", src: image6 },
-  { id: 7, type: "image", src: image7 },
-  { id: 8, type: "image", src: image8 },
-  { id: 9, type: "image", src: image9 },
-  { id: 10, type: "image", src: image10 },
-  { id: 11, type: "video", src: video1 },
-  { id: 12, type: "video", src: video2 },
-  { id: 13, type: "video", src: video3 },
+  {
+    id: 1,
+    type: "image",
+    src: image1,
+    alt: "Wedding celebration entry arrangements by Gowtham Events",
+  },
+  {
+    id: 2,
+    type: "image",
+    src: image2,
+    alt: "Grand wedding entry with special effects by Gowtham Events",
+  },
+  {
+    id: 3,
+    type: "image",
+    src: image3,
+    alt: "Wedding event entry arrangements in Tenali",
+  },
+  {
+    id: 4,
+    type: "image",
+    src: image4,
+    alt: "Special effects for wedding celebrations by Gowtham Events",
+  },
+  {
+    id: 5,
+    type: "image",
+    src: image5,
+    alt: "Reception grand entry arrangements by Gowtham Events",
+  },
+  {
+    id: 6,
+    type: "image",
+    src: image6,
+    alt: "Celebration entry effects at a special event",
+  },
+  {
+    id: 7,
+    type: "image",
+    src: image7,
+    alt: "Wedding celebration special effects in Tenali",
+  },
+  {
+    id: 8,
+    type: "image",
+    src: image8,
+    alt: "Event entry arrangements by Gowtham Events",
+  },
+  {
+    id: 9,
+    type: "image",
+    src: image9,
+    alt: "Special event entry setup for a wedding celebration",
+  },
+  {
+    id: 10,
+    type: "image",
+    src: image10,
+    alt: "Wedding and celebration entry effects by Gowtham Events",
+  },
+  {
+    id: 11,
+    type: "video",
+    src: video1,
+    title: "Wedding entry special effects",
+  },
+  {
+    id: 12,
+    type: "video",
+    src: video2,
+    title: "Celebration entry effects",
+  },
+  {
+    id: 13,
+    type: "video",
+    src: video3,
+    title: "Gowtham Events special effects showcase",
+  },
 ];
 
 export default function Gallery() {

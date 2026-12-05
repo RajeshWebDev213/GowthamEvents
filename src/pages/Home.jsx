@@ -19,9 +19,9 @@ const services = [
 ];
 
 const recentEvents = [
-  { src: image1 },  
-  {  src: image2 },
-  {  src: image3 },
+  { src: image1 , alt : "image1-entry"},  
+  {  src: image2 , alt : "image2-entry"},
+  {  src: image3 , alt : "image3-entry"},
 ];
 
 const testimonials = [
