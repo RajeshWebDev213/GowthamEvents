@@ -2,9 +2,16 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { X, ArrowUpRight, Camera, Play } from "lucide-react";
 
-import image1 from "../assets/Eimages/i1.png";
-import image2 from "../assets/Eimages/i2.png";
-import image3 from "../assets/Eimages/i3.png";
+import image1 from "../assets/Eimages/i1.webp";
+import image2 from "../assets/Eimages/i2.webp";
+import image3 from "../assets/Eimages/i3.webp";
+import image4 from "../assets/Eimages/i4.webp";
+import image5 from "../assets/Eimages/i5.webp";
+import image6 from "../assets/Eimages/i6.webp";
+import image7 from "../assets/Eimages/i7.webp";
+import image8 from "../assets/Eimages/i8.webp";
+import image9 from "../assets/Eimages/i9.webp";
+import image10 from "../assets/Eimages/i10.webp";
 
 import video1 from "../assets/Evideos/v1.mp4";
 import video2 from "../assets/Evideos/v2.mp4";
@@ -14,9 +21,16 @@ const galleryItems = [
   { id: 1, type: "image", src: image1 },
   { id: 2, type: "image", src: image2 },
   { id: 3, type: "image", src: image3 },
-  { id: 4, type: "video", src: video1 },
-  { id: 5, type: "video", src: video2 },
-  { id: 6, type: "video", src: video3 },
+  { id: 4, type: "image", src: image4 },
+  { id: 5, type: "image", src: image5 },
+  { id: 6, type: "image", src: image6 },
+  { id: 7, type: "image", src: image7 },
+  { id: 8, type: "image", src: image8 },
+  { id: 9, type: "image", src: image9 },
+  { id: 10, type: "image", src: image10 },
+  { id: 11, type: "video", src: video1 },
+  { id: 12, type: "video", src: video2 },
+  { id: 13, type: "video", src: video3 },
 ];
 
 export default function Gallery() {
@@ -114,9 +128,9 @@ export default function Gallery() {
                   />
 
                   <div className="absolute inset-0 flex items-center justify-center bg-black/10 transition-colors group-hover:bg-black/30">
-                    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-navy shadow-lg transition-transform duration-300 group-hover:scale-110">
+                    {/* <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-navy shadow-lg transition-transform duration-300 group-hover:scale-110">
                       <Play size={24} fill="currentColor" />
-                    </span>
+                    </span> */}
                   </div>
                 </>
               )}

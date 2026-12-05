@@ -6,6 +6,8 @@ import {
   ArrowRight,
   CheckCircle2,
 } from "lucide-react";
+import hero from "../assets/hero.webp"
+
 
 const values = [
   {
@@ -72,7 +74,7 @@ export default function About() {
           {/* Image */}
           <div className="relative">
             <img
-              src="/images/stage-decor.jpg"
+              src={hero}
               alt="Beautiful event stage decoration by Gowtham Events"
               className="h-[320px] w-full rounded-2xl object-cover shadow-lg md:h-[420px]"
             />

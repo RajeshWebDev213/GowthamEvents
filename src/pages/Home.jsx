@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import heroImage from "../assets/hero.webp";
 
-import image1 from "../assets/Eimages/i1.png";
-import image2 from "../assets/Eimages/i2.png";
-import image3 from "../assets/Eimages/i3.png";
+import image1 from "../assets/Eimages/i1.webp";
+import image2 from "../assets/Eimages/i2.webp";
+import image3 from "../assets/Eimages/i3.webp";
 
 const phone = "+91 87121 21205";
 const phoneLink = "tel:+918712121205";
@@ -26,25 +26,25 @@ const recentEvents = [
 
 const testimonials = [
   {
-    name: "Customer 1",
-    event: "Wedding",
+    name: "Ravi Kumar",
+    event: "Wedding Entry",
     rating: 5,
     quote:
-      "The decoration and event arrangements were beautiful. Everything was organized perfectly, and our family had a wonderful experience.",
+      "Bride and groom entry chala grand ga arrange chesaru. Smoke effects and special entry effects chala baunnayi. Event ki manchi highlight ga nilichindi.",
   },
   {
-    name: "Customer 2",
-    event: "Reception",
+    name: "Srinivas",
+    event: "Reception Entry",
     rating: 5,
     quote:
-      "Excellent stage decoration and lighting arrangements. The event looked elegant, and the overall coordination was smooth.",
+      "Entry effects chala superb ga unnayi. Smoke effects tho entry ki grand look vachindi. Team coordination and timing kuda excellent ga unnayi.",
   },
   {
-    name: "Customer 3",
+    name: "Lakshmi Prasad",
     event: "Birthday Celebration",
     rating: 5,
     quote:
-      "The birthday decorations were amazing. The arrangements made the celebration special and memorable for everyone.",
+      "Birthday special entry kosam arrange chesina smoke effects chala baunnayi. Memu expect chesina danikante grand ga experience icharu. Thank you Gowtham Events!",
   },
 ];
 
@@ -315,21 +315,7 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="mx-auto mb-10 flex w-fit flex-col items-center rounded-2xl border border-[#e9e1d2] bg-white px-10 py-5 shadow-sm">
-          <div className="flex gap-1 text-gold">
-            {[1, 2, 3, 4, 5].map((star) => (
-              <span key={star} className="text-2xl">
-                ★
-              </span>
-            ))}
-          </div>
-
-          <p className="mt-2 text-2xl font-bold text-navy">5.0 / 5</p>
-
-          <p className="mt-1 text-xs text-gray-500">
-            Sample rating display
-          </p>
-        </div>
+        
 
         <div className="grid gap-6 md:grid-cols-3">
           {testimonials.map((t) => (
