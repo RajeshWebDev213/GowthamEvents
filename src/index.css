@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #3B2A8C;
+  --color-ivory: #FAF8F3;
+  --color-soft: #E6E1F5;
+  --color-navy: #1E1450;
+  --color-gold: #C9A227;
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    background-color: var(--color-ivory);
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  .section {
+    padding: 64px 20px;
+  }
+
+  @media (width >= 64rem) {
+    .section {
+      padding-inline: 64px;
+    }
+  }
+
+  .label {
+    display: block;
+    color: #85650F;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-radius: 16px;
+    background: #fff;
+    padding: 28px;
+  }
+
+  .btn {
+    display: inline-block;
+    border-radius: 9999px;
+    background: var(--color-brand);
+    color: #fff;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+  }
+}
+@keyframes whatsappPop {
+  0%, 100% {
+    transform: scale(1);
+  }
+  10% {
+    transform: scale(1.15);
+  }
+  20% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.1);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
